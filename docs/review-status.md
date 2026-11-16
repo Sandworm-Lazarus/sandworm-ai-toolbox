@@ -2,15 +2,15 @@
 
 [Home](../README.md) · [Methodology](methodology.md)
 
-Snapshot: **2026-11-11** · `2026-11-11-mcp-typescript-privacy-sandworm-ai-toolbox`
+Snapshot: **2026-11-16** · `2026-11-16-context-efficiency-sandworm-ai-toolbox`
 
 | Measure | Count |
 | --- | ---: |
 | Skill entries | 0 |
 | Skill collections | 0 |
-| Companion tools | 48 |
-| Tool categories | 19 |
-| Source repositories | 48 |
+| Companion tools | 50 |
+| Tool categories | 20 |
+| Source repositories | 50 |
 | Entry-reviewed | 0 |
 | Entry-overview | 0 |
 | Runtime-tested upstream skills | 0 |

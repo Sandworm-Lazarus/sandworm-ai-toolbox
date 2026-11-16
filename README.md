@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/banner.svg" alt="Sandworm AI Toolbox" width="100%"></p>
 
-<p align="center"><b>48 AI tools · 19 categories · 48 source repositories</b></p>
+<p align="center"><b>50 AI tools · 20 categories · 50 source repositories</b></p>
 
 # Sandworm AI Toolbox
 
@@ -39,9 +39,10 @@ python3 -m unittest discover -s tests -v
 | Observability | 2 |
 | Model gateways | 1 |
 | AI evaluation | 2 |
-| MCP development | 1 |
+| MCP development | 2 |
 | AI application SDKs | 1 |
 | Privacy & data handling | 1 |
+| Context efficiency | 1 |
 
 ## Use the collection
 
